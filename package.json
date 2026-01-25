@@ -1,0 +1,21 @@
+{
+  "name": "pr-impact-analyzer",
+  "version": "1.0.0",
+  "description": "PR Impact Analyzer using AST, Difftastic, SonarQube and LLMs",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@langchain/core": "^1.1.15",
+    "@langchain/groq": "^1.0.3",
+    "@langchain/openai": "^1.2.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "langchain": "^1.2.8",
+    "node-fetch": "^2.7.0"
+  }
+}

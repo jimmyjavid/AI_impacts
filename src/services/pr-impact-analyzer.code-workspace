@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "pr-impact-analyzer",
+			"path": "../.."
+		},
+		{
+			"name": "pr_analyzer",
+			"path": "../../../../Downloads/pr_analyzer"
+		},
+		{
+			"name": "PR_Diff_POC",
+			"path": "../../../PR_Diff_POC"
+		},
+		{
+			"name": "practice_api",
+			"path": "../../../practice_api"
+		}
+	],
+	"settings": {}
+}
